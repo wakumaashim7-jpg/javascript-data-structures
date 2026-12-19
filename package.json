@@ -21,7 +21,7 @@
     "pack:check": "npm pack --dry-run"
   },
   "keywords": ["stack", "queue", "linked-list", "data-structures", "javascript"],
-  "author": "Your Name",
+  "author": "Wakuma Hashim",
   "license": "MIT",
   "engines": {
     "node": ">=14.0.0"
