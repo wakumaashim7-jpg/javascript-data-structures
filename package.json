@@ -1,0 +1,29 @@
+{
+  "name": "js-structures-kit",
+  "version": "1.0.0",
+  "description": "A small, dependency-free JavaScript library implementing Stack, Queue and Singly Linked List.",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": [
+    "src",
+    "docs",
+    "examples",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "start": "node examples/usage.js",
+    "example": "node examples/usage.js",
+    "test": "node examples/usage.js",
+    "pack:check": "npm pack --dry-run"
+  },
+  "keywords": ["stack", "queue", "linked-list", "data-structures", "javascript"],
+  "author": "Your Name",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
